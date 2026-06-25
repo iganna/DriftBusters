@@ -1,0 +1,15 @@
+name: driftbusters
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - busco>=5.7      # find single-copy orthologs (miniprot, genome mode)
+  - mafft           # global alignment of ortholog pairs (background)
+  - minimap2        # homologous segments between the two genomes
+  - pyfaidx         # splice CDS out of the genome by gff coordinates
+  - biopython
+  - numpy
+  - pandas
+  - matplotlib
+  - seqkit
